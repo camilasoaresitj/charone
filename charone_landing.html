@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Studio short-stay em Itajaí com gestão profissional. Renda de R$4.608 a R$14.336/mês. A partir de R$325.000 com 10% de entrada.">
+<title>Charone Imóveis — Studio Investidor em Itajaí/SC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#060A26;--navy2:#0A1836;--gold:#C9A055;--gold-l:#EED294;
+  --white:#FFFFFF;--cream:#FAF8F2;--lgray:#F5F6F8;--dgray:#50525C;--dgreen:#086E32;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--navy);background:#fff;line-height:1.6}
+h1,h2,h3{font-family:'DM Serif Display',serif}
+.container{max-width:1140px;margin:0 auto;padding:0 24px}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.gold-line{display:block;width:40px;height:2px;background:var(--gold);margin-bottom:22px}
+.btn-gold{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:15px;padding:15px 34px;border-radius:4px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .1s;letter-spacing:.4px}
+.btn-gold:hover{background:var(--gold-l);transform:translateY(-1px)}
+.btn-wa{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:700;font-size:15px;padding:15px 30px;border-radius:4px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .1s}
+.btn-wa:hover{background:#1eb958;transform:translateY(-1px)}
+.btn-wa svg{width:20px;height:20px;fill:white;flex-shrink:0}
+section{padding:80px 0}
+.section-intro{font-size:16px;color:var(--dgray);max-width:600px;margin-bottom:44px;line-height:1.75}
+
+/* ── CTA BAND ── */
+.cta-band{background:var(--cream);border-top:1px solid rgba(201,160,85,.2);border-bottom:1px solid rgba(201,160,85,.2);padding:28px 0}
+.cta-band .container{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-band p{font-size:17px;font-weight:600;color:var(--navy);max-width:560px;line-height:1.4}
+.cta-band p span{color:var(--gold)}
+.cta-band-dark{background:var(--navy2);border-color:rgba(201,160,85,.15)}
+.cta-band-dark p{color:var(--white)}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--navy);border-bottom:1px solid rgba(201,160,85,.2)}
+.nav-inner{max-width:1140px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-logo img{height:38px;display:block}
+.nav-right{display:flex;align-items:center;gap:14px}
+.nav-phone{color:var(--gold-l);font-size:13px;text-decoration:none}
+@media(max-width:580px){.nav-phone{display:none}}
+
+/* ── HERO ── */
+#hero{padding:130px 0 90px;background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 70%,#121f45 100%);position:relative;overflow:hidden}
+#hero .container{position:relative;z-index:1}
+#hero h1{font-size:clamp(34px,5vw,58px);color:var(--white);line-height:1.15;max-width:680px;margin-bottom:18px}
+#hero h1 em{color:var(--gold);font-style:normal}
+#hero p{font-size:17px;color:rgba(255,255,255,.72);max-width:540px;margin-bottom:32px;line-height:1.75}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-ghost{display:inline-block;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.2);font-weight:600;font-size:14px;padding:15px 28px;border-radius:4px;text-decoration:none;transition:background .2s}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:36px;margin-top:56px;flex-wrap:wrap}
+.hero-stat{border-left:2px solid var(--gold);padding-left:14px}
+.hero-stat strong{display:block;font-size:26px;color:var(--gold);font-family:'DM Serif Display',serif}
+.hero-stat span{font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:1px}
+
+/* ── URGENCY ── */
+#urgency{background:var(--gold);padding:16px 0;text-align:center}
+#urgency p{font-size:14px;font-weight:700;color:var(--navy)}
+
+/* ── GALLERY STRIP ── */
+#gallery{padding:0;overflow:hidden}
+.gallery-track{display:flex;height:260px}
+.gallery-track img,.gallery-track video{flex:1;min-width:0;object-fit:cover;transition:flex .4s ease}
+.gallery-track img:hover,.gallery-track video:hover{flex:2.5}
+
+/* ── WHY ── */
+#por-que{background:var(--cream)}
+#por-que h2{font-size:clamp(26px,4vw,42px);margin-bottom:14px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:var(--white);border-radius:8px;padding:28px;border-top:3px solid var(--gold);box-shadow:0 2px 14px rgba(6,10,38,.06)}
+.card .icon{width:46px;height:46px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px}
+.card h3{font-family:'Inter',sans-serif;font-size:16px;font-weight:700;margin-bottom:8px}
+.card p{font-size:14px;color:var(--dgray);line-height:1.65}
+
+/* ── BENCHMARK ── */
+#benchmark{background:var(--navy)}
+#benchmark .tag{color:var(--gold)}
+#benchmark h2{color:var(--white);font-size:clamp(24px,4vw,40px);margin-bottom:14px;max-width:680px}
+#benchmark .section-intro{color:rgba(255,255,255,.6)}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:660px){.cmp-grid{grid-template-columns:1fr}}
+.cmp-card{border-radius:8px;padding:28px}
+.cmp-hotel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.cmp-studio{background:var(--gold)}
+.cmp-card h3{font-family:'Inter',sans-serif;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}
+.cmp-hotel h3{color:rgba(255,255,255,.45)}
+.cmp-studio h3{color:var(--navy)}
+.cmp-price{font-family:'DM Serif Display',serif;font-size:44px;line-height:1;margin-bottom:6px}
+.cmp-hotel .cmp-price{color:var(--white)}
+.cmp-studio .cmp-price{color:var(--navy)}
+.cmp-sub{font-size:12px;margin-bottom:20px}
+.cmp-hotel .cmp-sub{color:rgba(255,255,255,.45)}
+.cmp-studio .cmp-sub{color:rgba(6,10,38,.6)}
+.cmp-list{list-style:none}
+.cmp-list li{font-size:14px;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.07);display:flex;align-items:center;gap:8px}
+.cmp-hotel .cmp-list li{color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.07)}
+.cmp-hotel .cmp-list li::before{content:'✗';color:#e55}
+.cmp-studio .cmp-list li{color:var(--navy)}
+.cmp-studio .cmp-list li::before{content:'✓';color:var(--navy);font-weight:700}
+
+/* ── PERFIS ── */
+#perfis h2{font-size:clamp(26px,4vw,42px);margin-bottom:14px}
+.perfis-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:720px){.perfis-grid{grid-template-columns:1fr}}
+.perfil{border-radius:10px;overflow:hidden;box-shadow:0 4px 22px rgba(6,10,38,.1)}
+.perfil-hdr{padding:26px 28px}
+.perfil-navy .perfil-hdr{background:var(--navy)}
+.perfil-gold .perfil-hdr{background:var(--gold)}
+.perfil-hdr h3{font-family:'Inter',sans-serif;font-weight:700;font-size:16px;margin-bottom:6px}
+.perfil-navy .perfil-hdr h3{color:var(--white)}
+.perfil-gold .perfil-hdr h3{color:var(--navy)}
+.perfil-price{font-family:'DM Serif Display',serif;font-size:36px;line-height:1.1}
+.perfil-navy .perfil-price{color:var(--gold)}
+.perfil-gold .perfil-price{color:var(--navy)}
+.perfil-sub{font-size:13px;margin-top:4px}
+.perfil-navy .perfil-sub{color:var(--gold-l)}
+.perfil-gold .perfil-sub{color:rgba(6,10,38,.6)}
+.perfil-body{background:var(--white);padding:24px 28px}
+.ptable{width:100%;border-collapse:collapse}
+.ptable th{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--dgray);text-align:left;padding:8px 0;border-bottom:2px solid var(--lgray)}
+.ptable td{font-size:14px;padding:10px 0;border-bottom:1px solid var(--lgray);color:var(--navy)}
+.ptable td:last-child{text-align:right;font-weight:600}
+.perfil-callout{background:var(--lgray);border-radius:5px;padding:12px 14px;margin-top:14px;font-size:13px;color:var(--dgreen);font-weight:600}
+
+/* ── RENDA ── */
+#renda{background:var(--lgray)}
+#renda h2{font-size:clamp(26px,4vw,42px);margin-bottom:14px}
+.renda-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:720px){.renda-grid{grid-template-columns:1fr}}
+.renda-block h3{background:var(--navy);color:var(--white);font-family:'Inter',sans-serif;font-size:14px;font-weight:700;padding:12px 16px;border-radius:6px 6px 0 0}
+.rtable{width:100%;border-collapse:collapse;background:var(--white);border-radius:0 0 6px 6px;overflow:hidden}
+.rtable th{background:var(--navy2);color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:.8px;padding:10px 12px;text-align:left}
+.rtable td{padding:11px 12px;font-size:13px;border-bottom:1px solid var(--lgray);color:var(--navy)}
+.rtable tr:last-child td{border-bottom:none}
+.rtable tr:nth-child(even) td{background:var(--cream)}
+.hi{color:var(--dgreen);font-weight:700}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:32px}
+.metric{background:var(--navy);border-radius:8px;padding:22px;text-align:center}
+.metric strong{display:block;font-family:'DM Serif Display',serif;font-size:30px;color:var(--gold);margin-bottom:4px}
+.metric span{font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:1px}
+
+/* ── VIDEOS ── */
+#videos{background:var(--navy);padding:70px 0}
+#videos .tag{color:var(--gold)}
+#videos h2{color:var(--white);font-size:clamp(24px,4vw,38px);margin-bottom:14px}
+#videos .section-intro{color:rgba(255,255,255,.6)}
+.videos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.video-item{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:9/16;background:var(--navy2)}
+.video-item video{width:100%;height:100%;object-fit:cover;display:block}
+.video-item .v-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(6,10,38,.85));padding:20px 14px 14px;font-size:13px;color:var(--white);font-weight:600}
+
+/* ── PROCESSO ── */
+#processo h2{font-size:clamp(26px,4vw,42px);margin-bottom:14px}
+.steps{display:flex;flex-direction:column;gap:14px}
+.step{display:flex;align-items:flex-start;gap:18px;background:var(--lgray);border-radius:8px;padding:22px}
+.step-num{flex-shrink:0;width:50px;height:50px;background:var(--gold);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:22px;color:var(--navy);font-weight:700}
+.step-content h3{font-family:'Inter',sans-serif;font-size:15px;font-weight:700;color:var(--navy);margin-bottom:3px}
+.step-badge{display:inline-block;background:var(--navy);color:var(--gold);font-size:10px;padding:3px 9px;border-radius:20px;margin-bottom:7px;letter-spacing:.4px}
+.step-content p{font-size:14px;color:var(--dgray);line-height:1.65}
+
+/* ── CASOS ── */
+#casos{background:var(--cream)}
+#casos h2{font-size:clamp(26px,4vw,42px);margin-bottom:14px}
+.casos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.caso{background:var(--white);border-radius:8px;overflow:hidden;box-shadow:0 2px 14px rgba(6,10,38,.07)}
+.caso-hdr{background:var(--navy);padding:18px 22px;border-left:4px solid var(--gold)}
+.caso-hdr h3{font-family:'Inter',sans-serif;font-size:14px;font-weight:700;color:var(--white);margin-bottom:3px}
+.caso-hdr p{font-size:12px;color:var(--gold-l)}
+.caso-body{padding:18px 22px}
+.caso-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--lgray)}
+.caso-row:last-child{border-bottom:none}
+.caso-label{font-size:11px;color:var(--dgray);text-transform:uppercase;letter-spacing:.5px;min-width:100px}
+.caso-value{font-size:13px;color:var(--navy);font-weight:600;text-align:right}
+.caso-value.g{color:var(--dgreen)}
+
+/* ── FAQ ── */
+#faq h2{font-size:clamp(26px,4vw,42px);margin-bottom:14px}
+.faq-list{max-width:780px}
+.faq-item{border-bottom:1px solid var(--lgray)}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer;font-size:15px;font-weight:600;color:var(--navy);gap:14px;user-select:none}
+.faq-q:hover{color:var(--gold)}
+.chevron{flex-shrink:0;width:24px;height:24px;border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--gold);transition:transform .25s}
+.faq-item.open .chevron{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s;font-size:14px;color:var(--dgray);line-height:1.75}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:18px}
+
+/* ── FORM ── */
+#form-sec{background:var(--navy)}
+#form-sec .tag{color:var(--gold)}
+#form-sec h2{color:var(--white);font-size:clamp(26px,4vw,42px);margin-bottom:14px}
+#form-sec .section-intro{color:rgba(255,255,255,.62)}
+.form-layout{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media(max-width:760px){.form-layout{grid-template-columns:1fr;gap:36px}}
+.benefit-item{display:flex;align-items:flex-start;gap:13px;margin-bottom:22px}
+.benefit-icon{flex-shrink:0;width:40px;height:40px;background:rgba(201,160,85,.14);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px}
+.benefit-text strong{display:block;color:var(--gold);font-size:14px;margin-bottom:2px}
+.benefit-text p{color:rgba(255,255,255,.5);font-size:13px}
+.form-box{background:var(--white);border-radius:10px;padding:34px}
+.form-box h3{font-family:'Inter',sans-serif;font-size:19px;font-weight:700;color:var(--navy);margin-bottom:4px}
+.form-box>p{font-size:13px;color:var(--dgray);margin-bottom:26px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--navy);margin-bottom:5px}
+.field input{width:100%;padding:12px 14px;border:1.5px solid #dde0e8;border-radius:6px;font-size:15px;font-family:'Inter',sans-serif;color:var(--navy);transition:border-color .2s;outline:none}
+.field input:focus{border-color:var(--gold)}
+.field input.error{border-color:#d44}
+.check-field{display:flex;align-items:flex-start;gap:10px;margin-bottom:22px}
+.check-field input[type=checkbox]{width:17px;height:17px;margin-top:3px;accent-color:var(--gold);flex-shrink:0}
+.check-field label{font-size:13px;color:var(--dgray);cursor:pointer;line-height:1.5}
+.check-field label strong{color:var(--navy)}
+.btn-sub{width:100%;background:var(--gold);color:var(--navy);border:none;border-radius:6px;padding:15px;font-size:15px;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;transition:background .2s,transform .1s}
+.btn-sub:hover{background:var(--gold-l);transform:translateY(-1px)}
+.btn-sub:disabled{opacity:.6;cursor:not-allowed}
+.form-note{text-align:center;font-size:12px;color:var(--dgray);margin-top:10px}
+.form-success{display:none;text-align:center;padding:20px}
+.form-success .ck{width:56px;height:56px;background:var(--dgreen);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:26px;color:#fff}
+.form-success h4{font-size:19px;color:var(--navy);margin-bottom:6px}
+.form-success p{font-size:13px;color:var(--dgray)}
+
+/* ── FOOTER ── */
+footer{background:var(--navy2);border-top:1px solid rgba(201,160,85,.18);padding:40px 0;text-align:center}
+.f-logo img{height:44px;margin-bottom:10px}
+.f-creci{font-size:12px;color:rgba(255,255,255,.3);margin-bottom:14px}
+.f-links a{color:var(--gold-l);text-decoration:none;font-size:13px;margin:0 10px}
+.f-links a:hover{color:var(--gold)}
+.f-wa{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-weight:700;font-size:14px;padding:12px 24px;border-radius:24px;text-decoration:none;margin-top:18px;transition:background .2s}
+.f-wa:hover{background:#1eb958}
+.f-copy{font-size:11px;color:rgba(255,255,255,.22);margin-top:18px}
+
+/* ── WA FLOAT ── */
+.wa-float{position:fixed;bottom:26px;right:26px;z-index:200;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,.25);text-decoration:none;transition:transform .2s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:30px;height:30px;fill:white}
+
+@media(max-width:600px){section{padding:60px 0}.hero-stats{gap:22px}.gallery-track{height:180px}.videos-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- ════ CONFIG ════ -->
+<script>
+const CFG = {
+  whatsapp:     "5547992752270",
+  kommoWebhook: "COLE_AQUI_URL_WEBHOOK_MAKE_OU_KOMMO",
+  pdfUrl:       "COLE_AQUI_URL_DO_PDF_MANUAL",
+};
+function waLink(msg){ return `https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(msg||'Olá, Christian! Vi o site e quero saber mais sobre o investimento em studio em Itajaí.')}`; }
+</script>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo"><img src="assets/logo.png" alt="Charone Imóveis"></div>
+    <div class="nav-right">
+      <a href="tel:+5547992752270" class="nav-phone">📞 (47) 99275-2270</a>
+      <a href="#form-sec" class="btn-gold" style="padding:10px 20px;font-size:13px">Quero Investir</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container">
+    <span class="tag">Studio Short-Stay · Itajaí / SC</span>
+    <h1>Seu studio em Itajaí gerando<br><em>renda passiva</em> desde o<br>primeiro mês de entrega</h1>
+    <p>Gestão profissional completa — sem dor de cabeça com inquilino. Valorização de 14% ao ano. O hóspede paga o financiamento por você.</p>
+    <div class="hero-btns">
+      <a href="#form-sec" class="btn-gold">Quero o Manual do Investidor</a>
+      <a href="#" class="btn-wa" id="wa-hero">
+        <svg viewBox="0 0 32 32"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+        Falar no WhatsApp
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>14% a.a.</strong><span>Valorização estimada</span></div>
+      <div class="hero-stat"><strong>R$ 7.920</strong><span>Renda mensal realista</span></div>
+      <div class="hero-stat"><strong>R$ 325 mil</strong><span>A partir de</span></div>
+      <div class="hero-stat"><strong>10%</strong><span>Entrada mínima</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- URGENCY -->
+<div id="urgency">
+  <p>⚡ Unidades limitadas — empreendimentos em fase de lançamento em Itajaí/SC</p>
+</div>
+
+<!-- GALLERY STRIP (imagens Pulse + Itajaí) -->
+<div id="gallery">
+  <div class="gallery-track">
+    <img src="assets/pulse-1.jpg" alt="Pulse Studio Itajaí">
+    <img src="assets/itajai-1.jpg" alt="Itajaí">
+    <img src="assets/pulse-2.jpg" alt="Pulse Studio">
+    <img src="assets/itajai-2.jpg" alt="Itajaí">
+    <img src="assets/pulse-3.jpg" alt="Pulse Studio">
+    <img src="assets/itajai-3.jpg" alt="Itajaí">
+    <img src="assets/pulse-4.jpg" alt="Pulse Studio">
+  </div>
+</div>
+
+<!-- POR QUE ITAJAÍ -->
+<section id="por-que">
+  <div class="container">
+    <span class="tag">Localização Estratégica</span>
+    <span class="gold-line"></span>
+    <h2>Por que Itajaí é o destino<br>certo para seu capital</h2>
+    <p class="section-intro">Cidade portuária em crescimento acelerado, destino turístico consolidado e polo universitário — três fontes de demanda que mantêm a ocupação alta o ano todo.</p>
+    <div class="grid-4">
+      <div class="card">
+        <div class="icon">⚓</div>
+        <h3>Porto — Executivos e Negócios</h3>
+        <p>Maior porto exportador do Sul do Brasil. Fluxo constante de executivos e técnicos que precisam de hospedagem de médio prazo, fora da sazonalidade.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏖️</div>
+        <h3>Turismo — Alta Temporada Premium</h3>
+        <p>Balneário Camboriú a 10 km. Alta temporada dez–fev com diárias de R$500–800. Studio com cozinha compete direto com hotel 4 estrelas.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎓</div>
+        <h3>Univali — Demanda Contínua</h3>
+        <p>Uma das maiores universidades do Sul. Estudantes garantem ocupação mar–nov — modelo híbrido que maximiza o retorno anual.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📈</div>
+        <h3>Valorização Acima da Média</h3>
+        <p>Itajaí registra mais de 14% a.a. nos últimos 3 anos. Infraestrutura expandindo, demanda crescente, oferta de studios ainda restrita.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND 1 -->
+<div class="cta-band">
+  <div class="container">
+    <p>Quer saber se <span>Itajaí é o mercado certo para você?</span> Tira essa dúvida agora.</p>
+    <a href="#" class="btn-wa wa-trigger">
+      <svg viewBox="0 0 32 32"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+      Me chama no WhatsApp →
+    </a>
+  </div>
+</div>
+
+<!-- BENCHMARK -->
+<section id="benchmark">
+  <div class="container">
+    <span class="tag">Benchmark de Mercado</span>
+    <span class="gold-line"></span>
+    <h2>O Mercury BC cobra R$ 1.460 a diária.<br>Por um quarto. Sem cozinha.</h2>
+    <p class="section-intro">É aí que mora o lucro do seu studio. Mais espaço, mais privacidade, preço menor — o hóspede escolhe studio toda vez.</p>
+    <div class="cmp-grid">
+      <div class="cmp-card cmp-hotel">
+        <h3>Hotel 4 estrelas</h3>
+        <div class="cmp-price">R$ 1.460</div>
+        <div class="cmp-sub">por noite / por quarto</div>
+        <ul class="cmp-list">
+          <li>Um quarto apenas</li>
+          <li>Sem cozinha</li>
+          <li>Sem sala de estar</li>
+          <li>Até 2 pessoas</li>
+          <li>Frigobar e mesa na parede</li>
+        </ul>
+      </div>
+      <div class="cmp-card cmp-studio">
+        <h3>Studio Charone</h3>
+        <div class="cmp-price">R$ 500–800</div>
+        <div class="cmp-sub">por noite / unidade completa</div>
+        <ul class="cmp-list">
+          <li>Quarto + sala + cozinha completa</li>
+          <li>Acomoda até 4 pessoas</li>
+          <li>Lazer no condomínio</li>
+          <li>Academia e rooftop com piscina</li>
+          <li>Localização premium</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND 2 (dark) -->
+<div class="cta-band cta-band-dark">
+  <div class="container">
+    <p>Quer <span>ver as unidades disponíveis</span> hoje e simular o retorno no seu caso específico?</p>
+    <a href="#" class="btn-wa wa-trigger">
+      <svg viewBox="0 0 32 32"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+      Quero ver as unidades
+    </a>
+  </div>
+</div>
+
+<!-- PERFIS -->
+<section id="perfis">
+  <div class="container">
+    <span class="tag">Comparativo de Perfis</span>
+    <span class="gold-line"></span>
+    <h2>Dois tickets. Mesma alavancagem.</h2>
+    <p class="section-intro">10% de entrada, R$ 1.500/mês + R$ 9.000 semestrais durante 36 meses — mesma estrutura. Você escolhe pelo capital disponível.</p>
+    <div class="perfis-grid">
+      <div class="perfil perfil-navy">
+        <div class="perfil-hdr">
+          <h3>PERFIL A — FAZENDA / CENTRO</h3>
+          <div class="perfil-price">R$ 600.000</div>
+          <div class="perfil-sub">Região turística premium · Alto retorno por diária</div>
+        </div>
+        <div class="perfil-body">
+          <table class="ptable">
+            <tr><th>Condição</th><th>Valor</th></tr>
+            <tr><td>Entrada (10%)</td><td>R$ 60.000</td></tr>
+            <tr><td>Mensais × 36</td><td>R$ 1.500/mês</td></tr>
+            <tr><td>Semestrais × 6</td><td>R$ 9.000</td></tr>
+            <tr><td>Financiamento entrega</td><td>~R$ 4.000/mês</td></tr>
+          </table>
+          <div class="perfil-callout">↑ Valorização estimada em 3 anos: +R$ 289.127</div>
+        </div>
+      </div>
+      <div class="perfil perfil-gold">
+        <div class="perfil-hdr">
+          <h3>PERFIL B — PRÓXIMO À UNIVALI</h3>
+          <div class="perfil-price">R$ 325.000</div>
+          <div class="perfil-sub">Demanda universitária + turismo · Menor entrada</div>
+        </div>
+        <div class="perfil-body">
+          <table class="ptable">
+            <tr><th>Condição</th><th>Valor</th></tr>
+            <tr><td>Entrada (10%)</td><td>R$ 32.500</td></tr>
+            <tr><td>Mensais × 36</td><td>R$ 1.500/mês</td></tr>
+            <tr><td>Semestrais × 6</td><td>R$ 9.000</td></tr>
+            <tr><td>Financiamento entrega</td><td>~R$ 1.750/mês</td></tr>
+          </table>
+          <div class="perfil-callout">↑ Valorização estimada em 3 anos: +R$ 156.502</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND 3 -->
+<div class="cta-band">
+  <div class="container">
+    <p>Não sabe qual perfil escolher? <span>Me chama e a gente descobre juntos</span> em 5 minutos.</p>
+    <a href="#" class="btn-wa wa-trigger">
+      <svg viewBox="0 0 32 32"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+      Me chama no WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- RENDA -->
+<section id="renda">
+  <div class="container">
+    <span class="tag">Projeção de Renda</span>
+    <span class="gold-line"></span>
+    <h2>O que cada perfil gera após a entrega</h2>
+    <p class="section-intro">Receita líquida = faturamento bruto menos 20% de repasse à gestora. Saldo = renda líquida menos a parcela mensal do banco.</p>
+    <div class="renda-grid">
+      <div class="renda-block">
+        <h3>PERFIL A — R$ 600.000 · Short-Stay</h3>
+        <table class="rtable">
+          <tr><th>Cenário</th><th>Diária</th><th>Renda Líq.</th><th>Saldo</th></tr>
+          <tr><td>Conservador</td><td>R$ 320</td><td class="hi">R$ 4.608</td><td>+R$ 608</td></tr>
+          <tr><td>Realista</td><td>R$ 450</td><td class="hi">R$ 7.920</td><td class="hi">+R$ 3.920</td></tr>
+          <tr><td>Otimista</td><td>R$ 560</td><td class="hi">R$ 11.648</td><td class="hi">+R$ 7.648</td></tr>
+          <tr><td>Alta temporada</td><td>R$ 640</td><td class="hi">R$ 14.336</td><td class="hi">+R$ 10.336</td></tr>
+        </table>
+      </div>
+      <div class="renda-block">
+        <h3>PERFIL B — R$ 325.000 · Híbrido</h3>
+        <table class="rtable">
+          <tr><th>Período</th><th>Modalidade</th><th>Renda Mensal</th><th>Saldo</th></tr>
+          <tr><td>Mar–Nov</td><td>Estudante</td><td>R$ 2.200</td><td>+R$ 450</td></tr>
+          <tr><td>Dez–Fev</td><td>Airbnb Sazonal</td><td class="hi">R$ 5.200</td><td class="hi">+R$ 3.450</td></tr>
+          <tr><td>Média anual</td><td>Híbrido</td><td class="hi">R$ 2.950</td><td class="hi">+R$ 1.200</td></tr>
+          <tr><td>100% Short Stay</td><td>Airbnb</td><td class="hi">R$ 4.300</td><td class="hi">+R$ 2.550</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><strong>1,32%/mês</strong><span>Yield realista — Perfil A</span></div>
+      <div class="metric"><strong>+R$ 3.920</strong><span>Saldo líquido/mês — Perfil A</span></div>
+      <div class="metric"><strong>0,91%/mês</strong><span>Yield híbrido — Perfil B</span></div>
+      <div class="metric"><strong>+R$ 1.200</strong><span>Saldo médio/mês — Perfil B</span></div>
+    </div>
+    <div style="margin-top:36px;text-align:center">
+      <a href="#" class="btn-wa wa-trigger">
+        <svg viewBox="0 0 32 32" style="width:20px;height:20px;fill:white"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+        Quero uma simulação personalizada
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS ITAJAÍ -->
+<section id="videos">
+  <div class="container">
+    <span class="tag">Conheça Itajaí</span>
+    <span class="gold-line"></span>
+    <h2>A cidade que vai trabalhar<br>pelo seu dinheiro</h2>
+    <p class="section-intro">Veja por que Itajaí é um dos mercados imobiliários mais aquecidos do Sul do Brasil.</p>
+    <div class="videos-grid">
+      <div class="video-item">
+        <video src="assets/video-itajai-1.mp4" autoplay muted loop playsinline></video>
+        <div class="v-label">Itajaí — Centro e Orla</div>
+      </div>
+      <div class="video-item">
+        <video src="assets/video-itajai-2.mp4" autoplay muted loop playsinline></video>
+        <div class="v-label">Itajaí — Infraestrutura e Crescimento</div>
+      </div>
+      <div class="video-item">
+        <video src="assets/video-studio.mp4" autoplay muted loop playsinline></video>
+        <div class="v-label">Interior do Studio — Pulse</div>
+      </div>
+    </div>
+    <div style="margin-top:36px;text-align:center">
+      <a href="#" class="btn-wa wa-trigger" style="background:var(--gold);color:var(--navy)">
+        <svg viewBox="0 0 32 32" style="width:20px;height:20px;fill:var(--navy)"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+        Quero visitar um empreendimento
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section id="processo">
+  <div class="container">
+    <span class="tag">Como Funciona</span>
+    <span class="gold-line"></span>
+    <h2>Do contrato ao primeiro depósito<br>em 5 etapas</h2>
+    <p class="section-intro">Cada etapa é estruturada — você sabe o que vem a seguir, sem surpresas.</p>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><div class="step-content"><h3>Consultoria Inicial</h3><span class="step-badge">7 a 14 dias</span><p>Diagnóstico do seu perfil de investidor. Definição de capital, objetivos e horizonte. Apresentação dos empreendimentos e visita técnica.</p></div></div>
+      <div class="step"><div class="step-num">02</div><div class="step-content"><h3>Escolha e Reserva</h3><span class="step-badge">3 a 5 dias</span><p>Seleção da unidade (vista, andar, metragem). Reserva com sinal simbólico. Análise jurídica da incorporação registrada em cartório.</p></div></div>
+      <div class="step"><div class="step-num">03</div><div class="step-content"><h3>Contrato e Entrada</h3><span class="step-badge">15 a 30 dias</span><p>Assinatura do Contrato de Compra e Venda. Pagamento de 10% de entrada. Início das parcelas mensais durante a obra.</p></div></div>
+      <div class="step"><div class="step-num">04</div><div class="step-content"><h3>Obra e Acompanhamento</h3><span class="step-badge">36 meses</span><p>Relatórios fotográficos mensais. Reajuste pelo INCC. Suporte para cessões de direitos durante a obra.</p></div></div>
+      <div class="step"><div class="step-num">05</div><div class="step-content"><h3>Entrega e Operação</h3><span class="step-badge">Mês 37+</span><p>Vistoria, chaves, financiamento bancário (70%). Contrato com a gestora. Primeiro repasse no mês seguinte à entrega.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASOS -->
+<section id="casos">
+  <div class="container">
+    <span class="tag">Experiências Reais</span>
+    <span class="gold-line"></span>
+    <h2>Investidores reais. Números reais.</h2>
+    <p class="section-intro">Três perfis que migraram capital para studios short-stay em Itajaí.</p>
+    <div class="casos-grid">
+      <div class="caso">
+        <div class="caso-hdr"><h3>Carlos — Empresário, 52 anos</h3><p>Migrou de CDB para 2 studios em Itajaí</p></div>
+        <div class="caso-body">
+          <div class="caso-row"><span class="caso-label">Antes</span><span class="caso-value">R$ 800k em CDB — ~9,6% a.a. líquido</span></div>
+          <div class="caso-row"><span class="caso-label">Resultado</span><span class="caso-value g">+R$ 578k em 3 anos · R$ 12.500/mês</span></div>
+          <div class="caso-row"><span class="caso-label">Diferencial</span><span class="caso-value">Cessão de direitos a qualquer momento</span></div>
+        </div>
+      </div>
+      <div class="caso">
+        <div class="caso-hdr"><h3>Fernanda — Médica, 38 anos</h3><p>Primeiro investimento imobiliário</p></div>
+        <div class="caso-body">
+          <div class="caso-row"><span class="caso-label">Antes</span><span class="caso-value">Salário alto, sem investimentos ativos</span></div>
+          <div class="caso-row"><span class="caso-label">Resultado</span><span class="caso-value g">R$ 32.500 entrada · R$ 2.950/mês passivo</span></div>
+          <div class="caso-row"><span class="caso-label">Diferencial</span><span class="caso-value">Zero gestão — gestora cuida de tudo</span></div>
+        </div>
+      </div>
+      <div class="caso">
+        <div class="caso-hdr"><h3>Ricardo — Engenheiro, 45 anos</h3><p>Diversificou a carteira imobiliária</p></div>
+        <div class="caso-body">
+          <div class="caso-row"><span class="caso-label">Antes</span><span class="caso-value">Imóveis residenciais com inadimplência</span></div>
+          <div class="caso-row"><span class="caso-label">Resultado</span><span class="caso-value g">Sem inquilino problemático · sem contrato fixo</span></div>
+          <div class="caso-row"><span class="caso-label">Diferencial</span><span class="caso-value">Liquidez parcial via cessão durante a obra</span></div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:36px;text-align:center">
+      <a href="#" class="btn-wa wa-trigger">
+        <svg viewBox="0 0 32 32" style="width:20px;height:20px;fill:white"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+        Quero conversar sobre meu caso
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <span class="tag">Dúvidas Frequentes</span>
+    <span class="gold-line"></span>
+    <h2>O que todo investidor pergunta<br>antes de assinar</h2>
+    <p class="section-intro">Respostas diretas, sem enrolação.</p>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q">E se a obra atrasar? <span class="chevron">▾</span></div><div class="faq-a">Há cláusula de tolerância de 180 dias. Após esse prazo: multa diária ou rescisão com devolução corrigida. Incorporadoras com histórico em Itajaí entregam no prazo.</div></div>
+      <div class="faq-item"><div class="faq-q">Posso vender antes da entrega? <span class="chevron">▾</span></div><div class="faq-a">Sim — cessão de direitos. Empreendimentos em valorização saem com 20–40% de ágio sobre o valor pago, sem esperar as chaves.</div></div>
+      <div class="faq-item"><div class="faq-q">E se eu precisar do dinheiro antes? <span class="chevron">▾</span></div><div class="faq-a">Três caminhos: (a) cessão para outro investidor, (b) distrato contratual com retenção, (c) refinanciamento na entrega para liberar capital sem vender.</div></div>
+      <div class="faq-item"><div class="faq-q">Posso usar o studio nas férias? <span class="chevron">▾</span></div><div class="faq-a">Sim — você bloqueia datas no sistema da gestora. Recomendamos temporadas baixas para não perder receita das altas.</div></div>
+      <div class="faq-item"><div class="faq-q">É seguro juridicamente? <span class="chevron">▾</span></div><div class="faq-a">Incorporações registradas em cartório, contratos sob a Lei 4.591/64 e Lei 10.931/04 (patrimônio de afetação). O investimento imobiliário mais regulado do Brasil.</div></div>
+      <div class="faq-item"><div class="faq-q">Posso financiar na entrega? <span class="chevron">▾</span></div><div class="faq-a">Sim — bancos financiam até 70% do imóvel pronto em até 35 anos. Studios com matrícula individualizada são aceitos como garantia.</div></div>
+      <div class="faq-item"><div class="faq-q">E se a ocupação cair? <span class="chevron">▾</span></div><div class="faq-a">No cenário conservador (60% ocupação, R$ 320/diária), a renda líquida é R$ 4.608 — cobrindo a parcela do banco de R$ 4.000 com +R$ 608 de sobra.</div></div>
+    </div>
+    <div style="margin-top:36px">
+      <p style="font-size:16px;color:var(--dgray);margin-bottom:16px">Ainda tem dúvidas? A gente responde agora.</p>
+      <a href="#" class="btn-wa wa-trigger">
+        <svg viewBox="0 0 32 32" style="width:20px;height:20px;fill:white"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+        Tirar dúvida agora
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="form-sec">
+  <div class="container">
+    <span class="tag">Fale com um Especialista</span>
+    <span class="gold-line"></span>
+    <h2>Receba o Manual do<br>Investidor — gratuito</h2>
+    <p class="section-intro">Preencha abaixo. Nossa equipe entra em contato em até 2 horas úteis.</p>
+    <div class="form-layout">
+      <div>
+        <div class="benefit-item"><div class="benefit-icon">📊</div><div class="benefit-text"><strong>Manual completo do investidor</strong><p>21 páginas com simulações, perfis, casos reais e estrutura do investimento.</p></div></div>
+        <div class="benefit-item"><div class="benefit-icon">🏠</div><div class="benefit-text"><strong>Consultoria inicial gratuita</strong><p>Reunião de diagnóstico sem compromisso — entendemos seu perfil e objetivos.</p></div></div>
+        <div class="benefit-item"><div class="benefit-icon">⚡</div><div class="benefit-text"><strong>Resposta em até 2 horas</strong><p>Atendimento de seg a sáb, das 8h às 20h.</p></div></div>
+        <div class="benefit-item"><div class="benefit-icon">🔒</div><div class="benefit-text"><strong>Seus dados estão seguros</strong><p>Não compartilhamos suas informações com terceiros.</p></div></div>
+      </div>
+      <div class="form-box">
+        <h3>Quero saber mais</h3>
+        <p>Preencha e entramos em contato via WhatsApp.</p>
+        <form id="lead-form" novalidate>
+          <div class="field"><label for="f-nome">Nome completo *</label><input type="text" id="f-nome" placeholder="Seu nome completo" required></div>
+          <div class="field"><label for="f-wa">WhatsApp *</label><input type="tel" id="f-wa" placeholder="(47) 99999-9999" required></div>
+          <div class="field"><label for="f-email">E-mail *</label><input type="email" id="f-email" placeholder="seu@email.com" required></div>
+          <div class="check-field"><input type="checkbox" id="f-manual" checked><label for="f-manual">Quero receber o <strong>Manual do Investidor</strong> em PDF (gratuito)</label></div>
+          <button type="submit" class="btn-sub" id="btn-sub">Entrar em Contato pelo WhatsApp →</button>
+          <p class="form-note">🔒 Seus dados não serão compartilhados</p>
+        </form>
+        <div class="form-success" id="form-ok">
+          <div class="ck">✓</div>
+          <h4>Dados recebidos!</h4>
+          <p>Redirecionando para o WhatsApp em instantes...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="f-logo"><img src="assets/logo.png" alt="Charone Imóveis"></div>
+    <div class="f-creci">CRECI 50709 — Christian Charone</div>
+    <div class="f-links">
+      <a href="tel:+5547992752270">(47) 99275-2270</a>
+      <a href="mailto:contato@charoneebragaimoveis.com.br">contato@charoneebragaimoveis.com.br</a>
+      <a href="https://instagram.com/christiancharone" target="_blank">@christiancharone</a>
+    </div>
+    <a href="#" class="f-wa wa-trigger">
+      <svg viewBox="0 0 32 32" style="width:18px;height:18px;fill:white"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+      Falar com Christian agora
+    </a>
+    <div class="f-copy">© 2025 Charone Imóveis · Todos os direitos reservados · Números baseados em projeções de mercado — valores meramente ilustrativos</div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a class="wa-float wa-trigger" title="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.77.73 5.44 2.1 7.79L.5 31.5l7.92-2.08A15.45 15.45 0 0016 31.5C24.56 31.5 31.5 24.56 31.5 16S24.56.5 16 .5zm7.24 22.33c-.4-.2-2.34-1.15-2.7-1.28-.36-.13-.63-.2-.89.2-.26.39-1.02 1.28-1.25 1.55-.23.26-.46.29-.85.1-.4-.2-1.67-.62-3.19-1.97-1.18-1.05-1.97-2.34-2.2-2.74-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.7.2-.23.26-.39.4-.65.13-.26.07-.5-.03-.7-.1-.2-.9-2.15-1.23-2.95-.32-.77-.65-.67-.89-.68h-.76c-.26 0-.69.1-1.05.49-.36.39-1.38 1.35-1.38 3.28 0 1.94 1.41 3.81 1.61 4.07.2.26 2.77 4.23 6.71 5.93.94.4 1.67.65 2.24.83.94.3 1.8.26 2.47.16.75-.11 2.34-.96 2.67-1.88.33-.92.33-1.71.23-1.88-.1-.16-.36-.26-.75-.46z"/></svg>
+</a>
+
+<script>
+// Set all WA links
+const WA_MSG = "Olá, Christian! Vi o site e quero saber mais sobre o investimento em studio em Itajaí.";
+document.querySelectorAll('.wa-trigger, #wa-hero').forEach(el=>{
+  el.href = waLink(WA_MSG);
+  el.target = '_blank';
+  el.rel = 'noopener';
+});
+
+// Phone mask
+document.getElementById('f-wa').addEventListener('input',function(e){
+  let v=e.target.value.replace(/\D/g,'').slice(0,11);
+  if(v.length>=7) v=`(${v.slice(0,2)}) ${v.slice(2,7)}-${v.slice(7)}`;
+  else if(v.length>=3) v=`(${v.slice(0,2)}) ${v.slice(2)}`;
+  e.target.value=v;
+});
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(q=>{
+  q.addEventListener('click',()=>q.closest('.faq-item').classList.toggle('open'));
+});
+
+// Form submit
+document.getElementById('lead-form').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const nome=document.getElementById('f-nome').value.trim();
+  const wa=document.getElementById('f-wa').value.trim();
+  const email=document.getElementById('f-email').value.trim();
+  const pdf=document.getElementById('f-manual').checked;
+
+  let ok=true;
+  [{id:'f-nome',v:nome},{id:'f-wa',v:wa},{id:'f-email',v:email}].forEach(f=>{
+    const el=document.getElementById(f.id);
+    if(!f.v){el.classList.add('error');ok=false;}else el.classList.remove('error');
+  });
+  if(!ok)return;
+
+  const btn=document.getElementById('btn-sub');
+  btn.disabled=true; btn.textContent='Enviando...';
+
+  try{
+    await fetch(CFG.kommoWebhook,{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({nome,whatsapp:wa,email,quer_manual:pdf,origem:'Landing Charone',data:new Date().toISOString()})
+    });
+  }catch(err){console.warn('Webhook:',err);}
+
+  document.getElementById('lead-form').style.display='none';
+  document.getElementById('form-ok').style.display='block';
+
+  if(pdf && CFG.pdfUrl && !CFG.pdfUrl.startsWith('COLE')){
+    const a=document.createElement('a');
+    a.href=CFG.pdfUrl; a.download='Manual-Investidor-Charone.pdf'; a.click();
+  }
+
+  const msg=`Olá, Christian! Me chamo ${nome} e vi o site sobre o studio em Itajaí. Gostaria de saber mais sobre os perfis de investimento.`;
+  setTimeout(()=>window.open(`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(msg)}`,'_blank'),1500);
+});
+</script>
+</body>
+</html>
